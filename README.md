@@ -6,14 +6,14 @@
 <td width="42%" valign="top">
 
 <h1 align="center">Hi, I'm Ammaar Alam!</h1>
-<h6 align="center">Fourth-year CS Student @ Princeton <br> Backend / Full-Stack | Applied Math | Agentic Evals + Harnesses</h6>
+<h6 align="center">Fourth-year CS Student @ Princeton <br> Backend/Full-Stack | Applied Math | Agentic Evals + Harnesses</h6>
 
 <p align="center"><i>honestly just love building things</i></p>
 
 <ul>
-  <li>back building @ [stealth startup] alongside studies</li>
+  <li>back building @ <a href="https://www.curium.ai/">Curium</a> alongside studies</li>
 
-  <li>prev. SDE Intern @ <b>Amazon Leo</b>, working on satellite provisioning</li>
+  <li>prev. SDE Intern @ <a href="https://leo.amazon.com/">Amazon Leo</a>, working on satellite provisioning</li>
 
   <li>🧱 previously built: <a href="https://minebench.ai"><b>MineBench</b></a>, an open-source benchmark + evaluation harness for measuring AI spatial reasoning</li>
 
